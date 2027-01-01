@@ -80,3 +80,7 @@ Konva（注釈・素材編集）、MotionまたはAnime.js（画面遷移）、M
 - https://github.com/codetea-ping999/motion-studio-workbench
 - https://github.com/codetea-ping999/creative-coding-workbench
 - https://github.com/codetea-ping999/grok-agent-skills-workbench
+
+## 補足研究：モーション制作20候補
+
+[20件の固定出典と検証条件](docs/MOTION_STUDIO_REFERENCES.md)。既存集約との重複を整理し、Rigby2D・Vork・ActionMesh V2を優先候補として分類。北冥の出典は同定候補、ActionMesh V2は非商用研究限定。上流は未実行・素材同梱なし。

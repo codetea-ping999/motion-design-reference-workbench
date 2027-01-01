@@ -30,3 +30,7 @@ Start with Konva for annotations and transforms, Motion **or** Anime.js for UI t
 - https://github.com/codetea-ping999/grok-agent-skills-workbench
 
 This is an independent reference document, not a runtime integration. All fourteen commits and source documentation were checked; abbreviated URLs are resolved candidates, not guaranteed identical to the original post. No upstream runtime is tested.
+
+## Supplemental research
+
+[20 motion-studio references](docs/MOTION_STUDIO_REFERENCES.md) — 20 pinned candidates (one identity provisional), cross-catalog deduplication, separate license review, and Rigby2D/Vork/ActionMeshV2 evaluation gates. Reference only; no upstream runtime or assets added.
