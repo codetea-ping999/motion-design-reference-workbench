@@ -2,7 +2,7 @@
 
 A source-pinned catalog of fourteen motion-design tools for AI-assisted UI and video workflows. Start with a targeted use case instead of installing every tool.
 
-[日本語](README.ja.md) · [Pinned catalog](sources.lock.json) · [Evaluation checklist](docs/QA.md)
+[日本語](README.ja.md) · [Pinned catalog](sources.lock.json) · [Evaluation checklist](docs/QA.md) · [Six design-to-motion references](docs/DESIGN_TO_MOTION_REFERENCES.md)
 
 | Tool | Category | License / review status |
 | --- | --- | --- |
