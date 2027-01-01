@@ -1,6 +1,6 @@
 # モーションデザイン・リファレンス集
 
-AI制作のための14候補。後から必要な機能を選び出せる独立資料です。固定出典とライセンスは [sources.lock.json](sources.lock.json)、採用前の検証条件は [docs/QA.md](docs/QA.md)。
+AI制作のための14候補。後から必要な機能を選び出せる独立資料です。固定出典とライセンスは [sources.lock.json](sources.lock.json)、採用前の検証条件は [docs/QA.md](docs/QA.md)。[モーション制作6候補の追補](docs/DESIGN_TO_MOTION_REFERENCES.md)。
 
 ## affectUI — UIコンポーネント
 - [固定出典](https://github.com/flohoeller/affectui/tree/c4ca5e1f70da04c2f360736ca4cae92480dca983)
